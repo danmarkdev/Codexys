@@ -425,7 +425,7 @@ img{ -webkit-user-drag: none; user-drag: none; }
   object-position: center 20% !important; 
 }
 
-.team-card:nth-child(1) .member-photo img{ object-position: center 20% !important; }  /* Danmark  */
+.team-card:nth-child(1) .member-photo img{ object-position: center 75% !important; }  /* Danmark (desktop) */
 .team-card:nth-child(2) .member-photo img{ object-position: center 20% !important; }  /* Jedrick  */
 .team-card:nth-child(3) .member-photo img{ object-position: center 22% !important; }  /* Benedict */
 .team-card:nth-child(4) .member-photo img{ object-position: center 45% !important; }  /* John     */
@@ -468,6 +468,8 @@ img{ -webkit-user-drag: none; user-drag: none; }
   .team-card:hover{ transform: none; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
  
   .member-photo{ padding-top: 68%; }
+
+  .team-card:nth-child(1) .member-photo img{ object-position: center 60% !important; }  /* Danmark (mobile) */
  
   .team-card-body{ padding: 22px 20px 20px; }
   .member-role{ font-size: clamp(0.5rem, calc((100vw - 116px) / 25), 0.8rem); letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap; margin-bottom: 6px; }
